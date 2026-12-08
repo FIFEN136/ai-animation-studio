@@ -1,0 +1,35 @@
+[{"stream_name":"stderr","time":7.541576131,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.541617112,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.509097065,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.509127724,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.509136996,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.509144197,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.129844019,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.129881109,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.129884697,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.129887159,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.993864235,"data":"GPU : Tesla T4 | nombre de GPU visibles : 2 | processus : principal\n"}
+,{"stream_name":"stdout","time":17.993900661,"data":"précision : torch.float16\n"}
+,{"stream_name":"stdout","time":18.385092282,"data":"options automatiques : {'single_gpu': True}\n"}
+,{"stream_name":"stdout","time":30.928169089,"data":"lot : tts 8 éléments | interpolation False | upscale False | lipsync wav2lip\n"}
+,{"stream_name":"stderr","time":31.946963558,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":31.946986382,"data":"\n"}
+,{"stream_name":"stderr","time":31.946990513,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":38.576983978,"data":"voix s1_2_l1\n"}
+,{"stream_name":"stdout","time":41.644903331,"data":"voix s1_3_l1\n"}
+,{"stream_name":"stdout","time":43.086452094,"data":"voix s2_1_l1\n"}
+,{"stream_name":"stdout","time":48.225628256,"data":"voix s2_2_l1\n"}
+,{"stream_name":"stdout","time":49.556405065,"data":"voix s2_3_l1\n"}
+,{"stream_name":"stdout","time":50.58229088,"data":"voix s3_2_l1\n"}
+,{"stream_name":"stdout","time":52.067732632,"data":"voix s3_3_l1\n"}
+,{"stream_name":"stdout","time":52.919604121,"data":"voix s3_3_l2\n"}
+,{"stream_name":"stdout","time":52.919635151,"data":"results.zip prêt\n"}
+,{"stream_name":"stderr","time":58.18952074,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":58.189550675,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":58.342051207,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":58.342074552,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":59.126292251,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":59.214614686,"data":"[NbConvertApp] Writing 183424 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":61.831145043,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":62.696766825,"data":"[NbConvertApp] Writing 760215 bytes to __results__.html\n"}
+]

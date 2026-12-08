@@ -1,0 +1,12 @@
+import { useState } from "react"; import { Link } from "react-router-dom"; import { useMutation, useQueryClient } from "@tanstack/react-query"; import { Sparkles, Trash2 } from "lucide-react";
+import { useProjects } from "@/lib/hooks"; import { api } from "@/lib/api"; import { useStore } from "@/lib/store"; import { Button } from "@/components/ui/button"; import { Input } from "@/components/ui/input";
+import { Empty, PageHeader, Spinner, Stagger, Item } from "@/components/Common"; import { ProjectCard } from "@/components/ProjectCard"; import { Dialog, DialogContent } from "@/components/ui/dialog";
+export default function Projects() {
+  const { data, isLoading } = useProjects(); const [q, setQ] = useState(""); const [del, setDel] = useState<string | null>(null); const qc = useQueryClient(); const toast = useStore((s) => s.toast);
+  const m = useMutation({ mutationFn: (id: string) => api(`/projects/${id}`, { method: "DELETE" }), onSuccess: () => { qc.invalidateQueries({ queryKey: ["projects"] }); qc.invalidateQueries({ queryKey: ["stats"] }); toast("success", "Projet supprimé"); setDel(null); } });
+  const list = (data || []).filter((p) => p.name.toLowerCase().includes(q.toLowerCase()));
+  return (<div><PageHeader title="Mes projets" subtitle={`${data?.length ?? 0} projet(s)`} actions={<><Input aria-label="Rechercher" placeholder="Rechercher…" className="w-56" value={q} onChange={(e) => setQ(e.target.value)} /><Button asChild><Link to="/create"><Sparkles /> Nouveau</Link></Button></>} />
+    {isLoading ? <Spinner /> : list.length === 0 ? <Empty icon={<Sparkles />} title="Aucun projet" text="Vos vidéos apparaîtront ici." action={<Button asChild><Link to="/create">Créer une vidéo</Link></Button>} />
+      : <Stagger className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{list.map((p) => <Item key={p.id} className="relative"><ProjectCard p={p} /><Button variant="ghost" size="icon" aria-label={`Supprimer ${p.name}`} className="absolute left-2 top-2 bg-background/70" onClick={() => setDel(p.id)}><Trash2 className="text-destructive" /></Button></Item>)}</Stagger>}
+    <Dialog open={!!del} onOpenChange={(o) => !o && setDel(null)}><DialogContent title="Supprimer ce projet ?" description="Le projet et tous ses fichiers seront définitivement supprimés."><div className="flex justify-end gap-2"><Button variant="outline" onClick={() => setDel(null)}>Annuler</Button><Button variant="destructive" onClick={() => del && m.mutate(del)}>Supprimer</Button></div></DialogContent></Dialog></div>);
+}

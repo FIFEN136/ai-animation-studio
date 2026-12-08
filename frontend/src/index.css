@@ -1,0 +1,11 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+@layer base {
+  :root { --background: 228 36% 7%; --foreground: 220 30% 94%; --card: 228 32% 10%; --card-foreground: 220 30% 94%; --primary: 238 84% 67%; --primary-foreground: 0 0% 100%;
+    --secondary: 228 26% 16%; --secondary-foreground: 220 30% 94%; --muted: 228 26% 14%; --muted-foreground: 224 14% 62%; --accent: 262 70% 62%; --accent-foreground: 0 0% 100%;
+    --destructive: 0 78% 60%; --destructive-foreground: 0 0% 100%; --border: 228 24% 20%; --input: 228 24% 20%; --ring: 238 84% 67%; --radius: .75rem; --success: 152 62% 46%; --warning: 38 92% 56%; }
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground font-sans antialiased; background-image: radial-gradient(900px 420px at 85% -10%, hsl(262 70% 40% / .22), transparent 60%), radial-gradient(700px 380px at 0% 0%, hsl(238 84% 50% / .18), transparent 60%); background-attachment: fixed; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; } ::-webkit-scrollbar-thumb { background: hsl(228 20% 24%); border-radius: 8px; }
+}
+.grad-text { background: linear-gradient(90deg, hsl(215 95% 68%), hsl(262 85% 72%)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.grad-bg { background: linear-gradient(135deg, hsl(222 90% 58%), hsl(262 75% 58%)); }

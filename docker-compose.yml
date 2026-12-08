@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: aias, POSTGRES_PASSWORD: aias, POSTGRES_DB: aias }
+    volumes: [dbdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U aias"], interval: 5s, retries: 10 }
+  app:
+    build: .
+    ports: ["8000:8000"]
+    env_file: [.env]
+    environment:
+      DATABASE_URL: postgresql+psycopg://aias:aias@db:5432/aias
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: [media:/data, ~/.kaggle:/root/.kaggle:ro]
+    depends_on: { db: { condition: service_healthy } }
+volumes: { dbdata: {}, media: {} }

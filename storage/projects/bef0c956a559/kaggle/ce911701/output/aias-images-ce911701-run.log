@@ -1,0 +1,91 @@
+[{"stream_name":"stderr","time":8.012841141,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.012898548,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":9.110689364,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.110726362,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.110730305,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.110732735,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.783037846,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.783072388,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.783081211,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.783083825,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":19.271866893,"data":"GPU : Tesla T4 | nombre de GPU visibles : 2 | processus : principal\n"}
+,{"stream_name":"stdout","time":19.271900825,"data":"précision : torch.float16\n"}
+,{"stream_name":"stdout","time":20.213748541,"data":"options automatiques : {'single_gpu': True}\n"}
+,{"stream_name":"stdout","time":47.959581406,"data":"lot : images 3 éléments | interpolation False | upscale False | lipsync wav2lip\n"}
+,{"stream_name":"stderr","time":58.559905664,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":58.559944799,"data":"\n"}
+,{"stream_name":"stderr","time":58.559949205,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":72.044301825,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\n"}
+,{"stream_name":"stderr","time":72.044335718,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":72.044341865,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":72.044347597,"data":"\n"}
+,{"stream_name":"stderr","time":72.04435237,"data":"/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\n"}
+,{"stream_name":"stderr","time":72.044357804,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":72.044362412,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":72.161738927,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
+,{"stream_name":"stderr","time":72.161807133,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
+,{"stream_name":"stderr","time":72.161813043,"data":"\n"}
+,{"stream_name":"stderr","time":72.161817083,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\n"}
+,{"stream_name":"stderr","time":72.161821752,"data":"  deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\n"}
+,{"stream_name":"stderr","time":112.547465807,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (81 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":112.547512586,"data":"\n"}
+,{"stream_name":"stderr","time":112.547519323,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (81 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":112.561336004,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CLIPTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stderr","time":112.561362662,"data":"\n"}
+,{"stream_name":"stderr","time":112.561368364,"data":"[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer CLIPTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.\n"}
+,{"stream_name":"stderr","time":112.562302825,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', ultra sharp , 4 k']\n"}
+,{"stream_name":"stderr","time":112.562323603,"data":"\n"}
+,{"stream_name":"stderr","time":112.56232954,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', ultra sharp , 4 k']\n"}
+,{"stream_name":"stderr","time":114.228626609,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (81 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":114.228663805,"data":"\n"}
+,{"stream_name":"stderr","time":114.228669499,"data":"[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (81 \u003e 77). Running this sequence through the model will result in indexing errors\n"}
+,{"stream_name":"stderr","time":114.232710432,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', ultra sharp , 4 k']\n"}
+,{"stream_name":"stderr","time":114.23273341,"data":"\n"}
+,{"stream_name":"stderr","time":114.232738329,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', ultra sharp , 4 k']\n"}
+,{"stream_name":"stderr","time":134.143117632,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/stable_diffusion_xl/pipeline_stable_diffusion_xl.py:750: FutureWarning: `upcast_vae` is deprecated and will be removed in version 1.0.0. `upcast_vae` is deprecated. Please use `pipe.vae.to(torch.float32)`. For more details, please refer to: https://github.com/huggingface/diffusers/pull/12619#issue-3606633695.\n"}
+,{"stream_name":"stderr","time":134.143195604,"data":"  deprecate(\n"}
+,{"stream_name":"stderr","time":134.143201239,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":134.143205502,"data":"\n"}
+,{"stream_name":"stderr","time":134.143208994,"data":"/usr/local/lib/python3.13/dist-packages/diffusers/pipelines/stable_diffusion_xl/pipeline_stable_diffusion_xl.py:750: FutureWarning: `upcast_vae` is deprecated and will be removed in version 1.0.0. `upcast_vae` is deprecated. Please use `pipe.vae.to(torch.float32)`. For more details, please refer to: https://github.com/huggingface/diffusers/pull/12619#issue-3606633695.\n"}
+,{"stream_name":"stderr","time":134.143218595,"data":"  deprecate(\n"}
+,{"stream_name":"stderr","time":134.143221915,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":136.428063453,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":136.428098529,"data":"\n"}
+,{"stream_name":"stderr","time":136.428103866,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":139.025197468,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['of field , ultra sharp , 4 k']\n"}
+,{"stream_name":"stderr","time":139.025228664,"data":"\n"}
+,{"stream_name":"stderr","time":139.025233543,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['of field , ultra sharp , 4 k']\n"}
+,{"stream_name":"stderr","time":139.038017794,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['of field , ultra sharp , 4 k']\n"}
+,{"stream_name":"stderr","time":139.038040698,"data":"\n"}
+,{"stream_name":"stderr","time":139.03804498,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['of field , ultra sharp , 4 k']\n"}
+,{"stream_name":"stdout","time":139.101489205,"data":"image Tagne ok\n"}
+,{"stream_name":"stderr","time":154.858358481,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":154.858426667,"data":"\n"}
+,{"stream_name":"stderr","time":154.85843447,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":154.999455622,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":154.999530421,"data":"\n"}
+,{"stream_name":"stderr","time":154.999535845,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":159.14776926,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', ultra sharp , 4 k']\n"}
+,{"stream_name":"stderr","time":159.147804023,"data":"\n"}
+,{"stream_name":"stderr","time":159.147809019,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', ultra sharp , 4 k']\n"}
+,{"stream_name":"stderr","time":159.160552577,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', ultra sharp , 4 k']\n"}
+,{"stream_name":"stderr","time":159.16058227,"data":"\n"}
+,{"stream_name":"stderr","time":159.16058729,"data":"The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', ultra sharp , 4 k']\n"}
+,{"stream_name":"stdout","time":159.22296289,"data":"image Mamie Nana ok\n"}
+,{"stream_name":"stderr","time":175.193568478,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":175.193606783,"data":"\n"}
+,{"stream_name":"stderr","time":175.19361017,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":175.334967124,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stderr","time":175.335001175,"data":"\n"}
+,{"stream_name":"stderr","time":175.335005713,"data":"There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.\n"}
+,{"stream_name":"stdout","time":179.8368593,"data":"image Clara ok\n"}
+,{"stream_name":"stdout","time":180.154139544,"data":"results.zip prêt\n"}
+,{"stream_name":"stderr","time":185.161227767,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":185.161259099,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":185.323354181,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":185.323389995,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":186.148720031,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":186.250879485,"data":"[NbConvertApp] Writing 198820 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":188.971984202,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":189.875903424,"data":"[NbConvertApp] Writing 773754 bytes to __results__.html\n"}
+]
